@@ -79,3 +79,4 @@ android {
 # Smart Android App - Clean Architecture Folder Structure
 
 ```
+# smartFarm-Kotlin

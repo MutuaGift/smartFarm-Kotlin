@@ -40,3 +40,4 @@ release/
 
 app/release/app-release.apk
 /app/google-services.json
+keys.properties
